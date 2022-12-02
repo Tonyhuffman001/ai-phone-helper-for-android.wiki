@@ -1,0 +1,2 @@
+Welcome to the ai-phone-helper-for-android wiki!
+Goal is a ai for your phone that allow you to search where you want to go and do in life and instructs you and finds was to take you there in person and as a person.
